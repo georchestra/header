@@ -36,8 +36,8 @@
     {
       "label": "Datafeeder",
       "i18n": "datafeeder",
-      "url": "/import",
-      "activeAppUrl": "/import",
+      "url": "/dataset/",
+      "activeAppUrl": "/dataset",
       "hasRole": "ROLE_SUPERUSER,ROLE_IMPORT"
     },
     {
