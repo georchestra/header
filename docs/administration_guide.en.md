@@ -49,6 +49,7 @@ Config object fields:
 | `accountMenu` | array | Extra authenticated account dropdown links. | Optional; logout is appended automatically. |
 | `logoutUrl` | string | Logout URL. | Default `/logout`. |
 | `logoutExternalUrl` | string | Logout URL for external auth users. | Falls back to `logoutUrl`. |
+| `cgus` | object | Terms of use popup: `lang` (URL by language, `default` required) and `excludedUrls`. | No popup if not set. |
 | `displayFullnameInAccountBtn` | boolean | Show full name in account button. | Default `true`. |
 
 Navigation fields:

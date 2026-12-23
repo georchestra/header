@@ -75,6 +75,27 @@ All `accountMenu` items accept the following options:
 
 Roles control visibility; target applications remain responsible for access control.
 
+## Terms of use popup
+
+Set `config.cgus` to ask visitors to accept the terms of use. Without it, no popup is displayed. The choice is stored in the browser (`localStorage`).
+
+```json
+{
+  "config": {
+    "cgus": {
+      "lang": {
+        "default": "/public/cgu.html",
+        "eng": "/public/cgu_en.html"
+      },
+      "excludedUrls": ["/public/cgu"]
+    }
+  }
+}
+```
+
+- `lang`: URL of the terms of use by 3-letter language code. `default` is required and used for the other languages.
+- `excludedUrls`: paths on which the popup is not displayed. Include the terms of use pages, so that they can be read.
+
 ## Navigation
 
 Navigation can contain three types of objects: `link` (by default), `separator`, or `dropdown`.

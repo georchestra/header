@@ -13,5 +13,11 @@
   "remaining_days_msg_part1": "Apenas",
   "remaining_days_msg_part2": "dias para",
   "remaining_days_msg_part3": "alterar sua senha",
-  "account_details": "Minha conta"
+  "account_details": "Minha conta",
+  "cgu.cgu": "termos de uso",
+  "cgu.continue": "antes de continuar.",
+  "cgu.read": "Li e aceito os Termos",
+  "cgu.terms": "Termos e condições",
+  "cgu.thanks": "Por favor, leia e aceite os",
+  "cgu.validate": "Validar"
 }
