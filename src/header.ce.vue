@@ -8,6 +8,7 @@ import Menu from '@/ui/Menu.vue'
 import AccountItem from '@/ui/AccountItem.vue'
 import Logo from '@/ui/Logo.vue'
 import BurgerIcon from '@/ui/icons/BurgerIcon.vue'
+import CguModal from '@/ui/CguModal.vue'
 
 const props = defineProps<{
   activeApp?: string
@@ -211,6 +212,7 @@ onMounted(() => {
           </nav>
         </div>
       </div>
+      <CguModal />
     </template>
   </header>
 </template>

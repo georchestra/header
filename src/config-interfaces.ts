@@ -91,4 +91,11 @@ export interface Config {
   accountMenu?: AccountMenuItem[]
   //Menu items to display in the header
   displayFullnameInAccountBtn?: boolean
+  //Terms of use to accept before using the platform, no popup if not set
+  cgus?: {
+    //Terms of use URL by 3-letter language code (e.g. fre)
+    lang: { [code: string]: string; default: string }
+    //Paths on which the popup is not displayed
+    excludedUrls?: string[]
+  }
 }

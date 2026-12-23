@@ -13,5 +13,11 @@
   "remaining_days_msg_part1": "Nur noch",
   "remaining_days_msg_part2": "Tage zum",
   "remaining_days_msg_part3": "Ändern Sie Ihr Passwort",
-  "account_details": "Mein Konto"
+  "account_details": "Mein Konto",
+  "cgu.cgu": "Nutzungsbedingungen",
+  "cgu.continue": "bevor Sie fortfahren.",
+  "cgu.read": "Ich habe die AGB gelesen und akzeptiere sie",
+  "cgu.terms": "Geschäftsbedingungen",
+  "cgu.thanks": "Bitte lesen und akzeptieren Sie die",
+  "cgu.validate": "Bestätigen"
 }

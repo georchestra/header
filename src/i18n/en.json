@@ -13,5 +13,11 @@
   "remaining_days_msg_part1": "Only",
   "remaining_days_msg_part2": "days left to",
   "remaining_days_msg_part3": "change your password",
-  "account_details": "My account"
+  "account_details": "My account",
+  "cgu.cgu": "terms of use",
+  "cgu.continue": "before continuing.",
+  "cgu.read": "I have read and accept the terms of use",
+  "cgu.terms": "Terms and conditions",
+  "cgu.thanks": "Please read and accept the",
+  "cgu.validate": "Validate"
 }

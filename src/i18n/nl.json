@@ -13,5 +13,11 @@
   "remaining_days_msg_part1": "Nog maar",
   "remaining_days_msg_part2": "dagen om te",
   "remaining_days_msg_part3": "verander uw wachtwoord",
-  "account_details": "Mijn account"
+  "account_details": "Mijn account",
+  "cgu.cgu": "Gebruiksvoorwaarden",
+  "cgu.continue": "voordat u verdergaat.",
+  "cgu.read": "Ik heb de voorwaarden gelezen en accepteer ze",
+  "cgu.terms": "Algemene voorwaarden",
+  "cgu.thanks": "Lees en accepteer alstublieft de",
+  "cgu.validate": "Valideren"
 }

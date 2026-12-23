@@ -49,6 +49,7 @@ Champs de l'objet config :
 | `accountMenu` | tableau | Liens supplémentaires du menu du compte connecté. | Optionnel ; déconnexion ajoutée automatiquement. |
 | `logoutUrl` | string | URL de logout. | Defaut `/logout`. |
 | `logoutExternalUrl` | string | URL logout pour auth externe. | Fallback sur `logoutUrl`. |
+| `cgus` | objet | Popup des CGU : `lang` (URL par langue, `default` obligatoire) et `excludedUrls`. | Pas de popup si absent. |
 | `displayFullnameInAccountBtn` | boolean | Afficher le nom complet. | Defaut `true`. |
 
 Champs de navigation :
