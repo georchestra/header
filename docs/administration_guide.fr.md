@@ -75,7 +75,7 @@ Champs d'un lien :
 | `url` | string | URL cible. | Requis pour les liens. |
 | `target` | string | Cible d'ouverture du lien. | Optionnel : `_blank`, `_self`, `_parent`, `_top` ou nom de fenêtre. |
 | `i18n` | string | Cle i18n pour le libelle. | Optionnel. |
-| `activeAppLink` | string | Regle d'onglet actif. | Prefixes `start`, `exact`, `includes`, `end`. |
+| `activeAppUrl` | string | Regle d'onglet actif. | Prefixes `start`, `exact`, `includes`, `end`. |
 | `icon` | string | Nom de classe d'icone. | Depend de `iconsUrl`. |
 | `disabled` | boolean | Desactive le clic. | Optionnel. |
 
@@ -177,7 +177,7 @@ Exemple :
           "label": "WMS/WFS",
           "i18n": "customi18n",
           "url": "/geoserver/web",
-          "activeAppLink": "includes:/geoserver",
+          "activeAppUrl": "includes:/geoserver",
           "icon": "iconoir-map"
         }
       ],
@@ -190,7 +190,7 @@ Exemple :
               "label": "Console",
               "i18n": "users",
               "url": "/console/manager/home",
-              "activeAppLink": "/console",
+              "activeAppUrl": "/console",
               "icon": "iconoir-globe"
             }
           ]
@@ -236,7 +236,7 @@ Exemple :
 
 ## Matching de l'onglet actif
 
-Si plusieurs `activeAppLink` correspondent, la condition la plus longue l'emporte.
+Si plusieurs `activeAppUrl` correspondent, la condition la plus longue l'emporte.
 
 ## i18n
 

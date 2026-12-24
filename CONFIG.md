@@ -134,7 +134,7 @@ customClass: "custom-catalog-btn"
           "label": "WMS/WFS",
           "i18n": "customi18n",
           "url": "/geoserver/web",
-          "activeAppLink": "includes:/geoserver",
+          "activeAppUrl": "includes:/geoserver",
           "icon": "iconoir-map"
         }
       ],
@@ -147,14 +147,14 @@ customClass: "custom-catalog-btn"
               "label": "Console",
               "i18n": "users",
               "url": "/console/manager/home",
-              "activeAppLink": "/console",
+              "activeAppUrl": "/console",
               "icon": "iconoir-globe"
             },
             {
               "label": "Geonetwork",
               "i18n": "catalogue",
               "url": "/geonetwork/srv/:lang3/catalog.edit#/board",
-              "activeAppLink": "/geonetwork",
+              "activeAppUrl": "/geonetwork",
               "disabled": true
             }
           ]
@@ -162,7 +162,7 @@ customClass: "custom-catalog-btn"
         {
           "label": "Superset admin stuff",
           "url": "/superset",
-          "activeAppLink": "/superset",
+          "activeAppUrl": "/superset",
           "hasRole": "ROLE_SUPERUSER,ROLE_SUPERSET_*",
           "icon": "iconoir-graph-up"
         }
@@ -182,8 +182,8 @@ If two conditions can be resolved for a link to be active, the longest one will 
 
 URL of tab : /mapstore/#/home
 
-- Condition 1 : activeAppLink /mapstore
-- Condition 2 : activeAppLink /mapstore/#/home
+- Condition 1 : activeAppUrl /mapstore
+- Condition 2 : activeAppUrl /mapstore/#/home
 
 Condition 2 will be used because /mapstore/#/home = 16 characters.
 

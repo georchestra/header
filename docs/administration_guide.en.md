@@ -75,7 +75,7 @@ Link fields:
 | `url` | string | Target URL. | Required for links. |
 | `target` | string | Where to open the link. | Optional: `_blank`, `_self`, `_parent`, `_top`, or a window name. |
 | `i18n` | string | i18n key for label. | Optional. |
-| `activeAppLink` | string | Active tab matcher. | `start`, `exact`, `includes`, `end` prefixes supported. |
+| `activeAppUrl` | string | Active tab matcher. | `start`, `exact`, `includes`, `end` prefixes supported. |
 | `icon` | string | Icon class name. | Depends on `iconsUrl`. |
 | `disabled` | boolean | Disable clicking. | Optional. |
 
@@ -174,7 +174,7 @@ Example:
           "label": "WMS/WFS",
           "i18n": "customi18n",
           "url": "/geoserver/web",
-          "activeAppLink": "includes:/geoserver",
+          "activeAppUrl": "includes:/geoserver",
           "icon": "iconoir-map"
         }
       ],
@@ -187,7 +187,7 @@ Example:
               "label": "Console",
               "i18n": "users",
               "url": "/console/manager/home",
-              "activeAppLink": "/console",
+              "activeAppUrl": "/console",
               "icon": "iconoir-globe"
             }
           ]
@@ -233,7 +233,7 @@ Example:
 
 ## Active tab matching
 
-If multiple `activeAppLink` patterns match, the longest match wins.
+If multiple `activeAppUrl` patterns match, the longest match wins.
 
 ## i18n
 

@@ -91,7 +91,7 @@ function toggleDropdown(index: number) {
             class="bg-gray-50 text-center"
           >
             <a
-              v-for="sub in asDropdown(item).items"
+              v-for="sub in asDropdown(item).items?.filter(checkCondition)"
               :key="sub.label"
               :href="replaceUrlsVariables(sub.url)"
               :target="sub.target"
