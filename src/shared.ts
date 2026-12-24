@@ -53,6 +53,6 @@ export function checkCondition(item: Link | Separator | Dropdown): boolean {
 export function replaceUrlsVariables(url: string = ''): string {
   return url
     .replace(/:lang3/, state.lang3)
-    .replace(/:origin/, encodeURI(window.location.origin))
-    .replace(/:currentUrl/, encodeURI(window.location.href))
+    .replace(/:origin/, window.location.origin)
+    .replace(/:currentUrl/, window.location.href)
 }
